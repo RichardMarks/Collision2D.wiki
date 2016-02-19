@@ -1,5 +1,3 @@
-# Getting Started with Collision2D
-
 ## Installation
 
 The easiest way to install Collision2D is to simply clone this repository to your local machine and then copy `Collision2D.js` into your project.
