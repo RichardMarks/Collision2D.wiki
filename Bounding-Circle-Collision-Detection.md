@@ -1,5 +1,7 @@
 ![Bounding Circles: No Collision](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/circle_no_collision.png)
 
+![Bounding Circles: Collision](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/circle_collision.png)
+
 You can create a bounding circle collider using the following code.
 ```javascript
 // assume that puck is an EaselJS DisplayObject (Sprite, Container, etc...)
