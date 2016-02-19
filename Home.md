@@ -5,7 +5,7 @@ Here you will find details on how to use the Collision2D API in your projects, a
 
 ## Detailed Guides
 * [[Getting Started|Getting-Started-with-Collision2D]]
-* [[Box Collision|box-collision]]
+* [[Box Collision|Bounding-Box-Collision-Detection]]
 * [[Circle Collision|circle-collision]]
 * [[Pixel Perfect Collision|pixel-perfect-collision]]
 
