@@ -1,8 +1,16 @@
+You probably have wondered how you can accurately detect collisions between objects that are not rectangular or circular in shape. 
+
 ![Alpha Intro](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/alpha_intro.png)
+
+You may have thought to just try bounding boxes or bounding circles anyway.
 
 ![Alpha Intro2](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/alpha_intro2.png)
 
+Enter the solution. Using pixel perfect collision, or alpha-pixel testing to be more accurate.
+
 ![Alpha Detail](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/alpha_detail.png)
+
+The process of testing the pixels is pretty simple as the image below depicts.
 
 ![Alpha Detail2](https://github.com/RichardMarks/Collision2D/blob/wiki/wiki/alpha_detail2.png)
 
