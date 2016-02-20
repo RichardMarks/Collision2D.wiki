@@ -2,7 +2,9 @@
 
 The easiest way to install Collision2D is to simply clone this repository to your local machine and then copy `Collision2D.js` into your project.
 
-You may also install Collision2D using **npm** using the command `npm install RichardMarks/Collision2D`
+You may also install Collision2D using **npm** 
+
+using the command `npm install RichardMarks/Collision2D`
 
 ## Imports
 
