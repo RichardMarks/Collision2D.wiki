@@ -1,4 +1,3 @@
-# Collision2D Wiki
 Welcome to the Collision2D wiki!
 
 Here you will find details on how to use the Collision2D API in your projects, and how the various functions actually work.
