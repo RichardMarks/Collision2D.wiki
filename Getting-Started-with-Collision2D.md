@@ -30,7 +30,9 @@ const colB = c2d.createBoxCollider({displayObject: objB});
 ```
 
 There are other collider types you can create other than box colliders. 
-**Editor Note: Add links to collider pages**
+* [[Box Collision|Bounding-Box-Collision-Detection]]
+* [[Circle Collision|Bounding-Circle-Collision-Detection]]
+* [[Pixel Perfect Collision|Pixel-Perfect-Collision-Detection]]
 
 ## Test Collisions
 
